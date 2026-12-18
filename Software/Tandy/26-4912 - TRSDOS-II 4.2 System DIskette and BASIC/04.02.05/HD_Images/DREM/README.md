@@ -29,3 +29,7 @@ Disk geometry is as follows:
 * Interleave: 7
 
 
+
+## Image History
+
+The original DREM dump of this disk was incomplete: everything from sector 9,280 (cylinder 68) on was blank, so BASIC and 19 other programs were missing. In December 2026 the image was rebuilt from the David Gesswein MFM capture in `../DG/512x8_trsdos_425_wd1010.emu`. All 69,632 sectors decoded with good CRCs. The rebuilt image contains every program from the TRSDOS-II 4.2.5 system floppy (`TDOS425.IMD`), and it was verified in trs80gp. The DG capture was taken at a different time from the old dump, so a few directory and allocation-table sectors differ from it. The decoder is `tools/emu2dsk.py` at the root of this repository. The incomplete dump is in this repository's git history.
